@@ -1,0 +1,6 @@
+{
+  "name": "LudoBR",
+  "description": "Extraia jogos de navegador por URL, traduza todo o conteúdo para PT-BR em tempo real com compatibilidade automática, teste ao vivo e baixe em ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
